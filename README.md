@@ -1,54 +1,49 @@
 <div align="center">
 
-  <img src="https://img.shields.io/badge/SAI_SOLO-TheSaiSolo-d97706?style=for-the-badge&logo=github&logoColor=fffbeb" alt="TheSaiSolo" />
-  <img src="https://img.shields.io/badge/DEVELOPING-Bots_%7C_Mini_Apps_%7C_WebRTC_%7C_APK-4a1525?style=for-the-badge&logo=codeforces&logoColor=fbbf24" alt="Development" />
-  <img src="https://img.shields.io/badge/COMMERCE-Purchasing_%26_Selling-78350f?style=for-the-badge&logo=tag&logoColor=fde68a" alt="Purchasing and Selling" />
+  <!-- 1. Animated Waving Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=165&section=header&text=SAI%20SOLO&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developing%20%E2%80%A2%20Purchasing%20%E2%80%A2%20Selling%20%E2%80%A2%20Digital%20Projects&descAlignY=60&descSize=16" width="100%" alt="Sai Solo Banner"/>
 
-  <br/><br/>
-
+  <!-- 2. Animated Typing Effect -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&pause=1000&color=FBBF24&background=1A0D12&center=true&vCenter=true&repeat=true&width=760&height=48&lines=Sai+Solo+%7C+Bots%2C+Mini+Apps%2C+WebRTC+%26+APKs;Developing+%E2%80%A2+Purchasing+%E2%80%A2+Selling+Digital+Work;FastAPI+Backends+%26+Capacitor+Android+Builds" alt="Animated Typing Header" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=46&lines=Sai+Solo+%7C+Bots%2C+WebRTC+%26+Web%2FAPK+Apps;Developing+%26+Shipping+Fast+Solutions;Purchasing+%26+Selling+Digital+Work+%26+Deals" alt="Typing SVG" />
   </a>
+
+  <br/>
+
+  <!-- Rounded Badges -->
+  <img src="https://img.shields.io/badge/Focus-Development%20%26%20Digital%20Commerce-0ea5e9?style=for-the-badge" alt="Focus" />
+  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20FastAPI%20%7C%20WebRTC%20%7C%20APK-1e293b?style=for-the-badge" alt="Stack" />
+  <img src="https://img.shields.io/badge/Deals-Purchasing%20%26%20Selling-0284c7?style=for-the-badge" alt="Deals" />
 
 </div>
 
 <br/>
 
-## About **Sai Solo** (`TheSaiSolo`)
+## About **Sai Solo**
 
-**Sai Solo** (`@TheSaiSolo`) is a multi-purpose hub focused on **software development, purchasing, selling, and digital projects**.
+I am **Sai Solo** (`TheSaiSolo`), working across **software development, purchasing, selling, and digital projects**. I build practical tools—from Telegram bots and Mini Apps to FastAPI backends, real-time WebRTC/audio apps, and Android APKs—while also handling sourcing, buying, selling, and delivering digital work cleanly and fast.
 
-* **Bots & Mini Apps:** Custom Telegram bots, automation workflows, and interactive Mini Apps
-* **Real-Time & Web/APK:** WebRTC voice/audio experiences, FastAPI backends, and Capacitor Android APKs
-* **Purchasing & Selling:** Sourcing, buying, selling, and delivering digital tools, scripts, and custom setups
+* **Core Focus:** Python, FastAPI, Node.js, Telegram Bots & Mini Apps, WebRTC/Audio, Web & Capacitor Android Apps
+* **Commerce & Deals:** Purchasing, selling, and managing digital products, tools, and project deliverables
 
 ---
 
-## Core Focus & Stack
+## Tech Stack & Tools
 
 <div align="center">
 
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,js,nodejs,express,mongodb,redis,androidstudio,git,github,docker,aws&perline=6&theme=dark" alt="Tech Icons" />
+  <!-- Rounded App Icons -->
+  <img src="https://skillicons.dev/icons?i=python,fastapi,js,nodejs,express,html,css,mongodb,redis,androidstudio,git,github,docker,aws&perline=7" alt="Rounded Tech Icons" />
 
   <br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=950&color=FDE68A&background=1A0D12&center=true&vCenter=true&repeat=true&width=760&height=44&lines=Python+%E2%80%A2+FastAPI+%E2%80%A2+Node.js+%E2%80%A2+JavaScript;WebRTC+%E2%80%A2+Telegram+Bots+%E2%80%A2+Capacitor+APK;MongoDB+%E2%80%A2+Redis+%E2%80%A2+Git+%E2%80%A2+Cloud+Deployments" alt="Stack Ticker" />
+  <!-- Animated Tech Ticker -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=950&color=7DD3FC&center=true&vCenter=true&repeat=true&width=760&height=44&lines=Python+%E2%80%A2+FastAPI+%E2%80%A2+Node.js+%E2%80%A2+JavaScript;Telegram+Bots+%26+Mini+Apps+%E2%80%A2+WebRTC+Audio;Capacitor+Android+APK+%E2%80%A2+MongoDB+%E2%80%A2+Redis" alt="Tech Ticker" />
 
 </div>
 
----
-
-## Discovery & Search Keywords
-
-`Sai Solo` • `TheSaiSolo` • `saisolo` • `Telegram Bot` • `Telegram Mini App` • `FastAPI` • `WebRTC` • `Android APK` • `Buy and Sell Digital Projects`
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TheSaiSolo&show_icons=true&bg_color=1a0d12&title_color=fbbf24&icon_color=fb7185&text_color=fffbeb&border_color=4a1525" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=TheSaiSolo&background=1a0d12&ring=fbbf24&fire=fb7185&currStreakLabel=fbbf24&sideNums=fffbeb&sideLabels=fde68a&dates=fde68a&border=4a1525" alt="GitHub Streak" />
-
-</div>
+```text
+Languages & Web  : Python, JavaScript, Node.js, Express, HTML5, CSS3
+Backend & APIs   : FastAPI, Uvicorn, REST APIs, WebSockets / WebRTC
+Bots & Mobile    : Telegram Bot APIs, Mini Apps, Capacitor (Android APK)
+Databases & Ops  : MongoDB, Redis, Git, Docker / Cloud Hosting
