@@ -1,11 +1,7 @@
 <div align="center">
 
-  <!-- Animated Warm Hero Typing Header -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=24&pause=950&color=FBBF24&background=1A0D12&center=true&vCenter=true&repeat=true&width=780&height=52&lines=SAI+SOLO+%7C+TheSaiSolo;DEVELOPING+%E2%9C%A6+PURCHASING+%E2%9C%A6+SELLING;BOTS+%7C+MINI+APPS+%7C+WEBRTC+%7C+ANDROID+APK" alt="Sai Solo Animated Header" />
-  </a>
-
-  <br/><br/>
+  <!-- 1. Animated Waving Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=165&section=header&text=SAI%20SOLO&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developing%20%E2%80%A2%20Purchasing%20%E2%80%A2%20Selling%20%E2%80%A2%20Digital%20Projects&descAlignY=60&descSize=16" width="100%" alt="Sai Solo Banner"/>
 
   <!-- Warm Aesthetic Rounded Badges -->
   <img src="https://img.shields.io/badge/SAI_SOLO-TheSaiSolo-b45309?style=for-the-badge&logo=sparkle&logoColor=fffbeb" alt="Hub Badge" />
