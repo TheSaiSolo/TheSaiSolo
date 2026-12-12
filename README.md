@@ -1,96 +1,88 @@
 <div align="center">
 
-  <!-- 1. 3D Shaded Waving Hero Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0f172a,80:0284c7,100:38bdf8&height=210&section=header&text=SAI%20SOLO&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=DEVELOPING%20%E2%9A%A1%20PURCHASING%20%E2%9A%A1%20SELLING%20%E2%9A%A1%20DIGITAL%20SYSTEMS&descAlignY=63&descSize=15&animation=fadeIn" width="100%" alt="Sai Solo 3D Hero"/>
+  <!-- 1. Warm Sunset / Obsidian Gold 3D Waving Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14090f,40:4a1525,75:b45309,100:f59e0b&height=205&section=header&text=SAI%20SOLO&fontSize=52&fontColor=fffbeb&fontAlignY=37&desc=DEVELOPING%20%E2%9C%A6%20PURCHASING%20%E2%9C%A6%20SELLING%20%E2%9C%A6%20DIGITAL%20CRAFT&descAlignY=63&descSize=15&animation=fadeIn" width="100%" alt="Sai Solo Warm Aesthetic Banner"/>
 
-  <!-- 2. Main Animated Terminal Typing Box -->
+  <!-- 2. Animated Aesthetic Typing Marquee -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=800&color=38BDF8&background=0F172A&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=85&lines=%E2%96%B6+SAI+SOLO+%7C+FULL-STACK+BOTS%2C+WEBRTC+%26+APK+ARCHITECT;%E2%9A%A1+DEVELOPING+%E2%80%A2+PURCHASING+%E2%80%A2+SELLING+DIGITAL+ASSETS" alt="Main Animated Terminal" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=22&duration=2500&pause=850&color=FBBF24&background=1A0D12&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=82&lines=%E2%9C%A6+SAI+SOLO+%7C+BOTS%2C+WEBRTC+AUDIO+%26+ANDROID+APK+STUDIO;%E2%9C%A6+CRAFTING+CODE+%E2%80%A2+BUYING+%26+SELLING+DIGITAL+WORKS" alt="Aesthetic Typing Header" />
   </a>
 
   <br/><br/>
 
-  <!-- 3. 3D-Style Glossy Pill Badges -->
-  <img src="https://img.shields.io/badge/ARCHITECTURE-BOTS_%26_MINI_APPS-0284c7?style=for-the-badge&logo=telegram&logoColor=white" alt="Bots" />
-  <img src="https://img.shields.io/badge/REALTIME-WEBRTC_%26_AUDIO-0f172a?style=for-the-badge&logo=webrtc&logoColor=38bdf8" alt="WebRTC" />
-  <img src="https://img.shields.io/badge/COMMERCE-BUY_%E2%80%A2_SELL_%E2%80%A2_DEPLOY-059669?style=for-the-badge&logo=shopify&logoColor=white" alt="Commerce" />
-  <img src="https://img.shields.io/badge/MOBILE-CAPACITOR_APK-1e293b?style=for-the-badge&logo=android&logoColor=34d399" alt="APK" />
+  <!-- 3. Warm Aesthetic Badges -->
+  <img src="https://img.shields.io/badge/SAI_SOLO-AESTHETIC_HUB-b45309?style=for-the-badge&logo=sparkle&logoColor=fffbeb" alt="Hub Badge" />
+  <img src="https://img.shields.io/badge/DEV-BOTS_%7C_WEBRTC_%7C_APK-4a1525?style=for-the-badge&logo=codeforces&logoColor=fbbf24" alt="Dev Badge" />
+  <img src="https://img.shields.io/badge/TRADE-PURCHASE_%26_SELL-78350f?style=for-the-badge&logo=tag&logoColor=fde68a" alt="Trade Badge" />
 
 </div>
 
 <br/>
 
-<!-- Animated Section Divider: Identity -->
+<!-- Section 01: 3D Sliced Badge + Animated Identity -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f172a,50:0369a1,100:0f172a&height=55&text=01%20%2F%2F%20IDENTITY%20%26%20CORE%20MATRIX&fontSize=20&fontColor=38bdf8&animation=scaleIn" width="95%" alt="Identity Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:4a1525,100:d97706&height=60&text=01%20%E2%80%A2%20IDENTITY%20%26%20AESTHETIC%20CORE&fontSize=19&fontColor=fffbeb&animation=scaleIn" width="92%" alt="01 Identity"/>
 
   <br/><br/>
 
-  <!-- Animated Identity Terminal (No Plain Text) -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=900&color=E0F2FE&background=0B1120&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=135&lines=%5BHANDLE%5D+%3A+Sai+Solo+%2F+saisolo;%5BFOCUS%5D++%3A+Software+Development+%2B+Purchasing+%2B+Selling;%5BBUILDS%5D+%3A+Telegram+Bots%2C+Mini+Apps%2C+FastAPI%2C+WebRTC+%26+APKs;%5BMODE%5D+++%3A+Fast+Execution+%E2%80%A2+Clean+Handovers+%E2%80%A2+Digital+Deals" alt="Identity Matrix" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=17&duration=2300&pause=850&color=FDE68A&background=1A0D12&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=130&lines=%E2%97%86+IDENTITY+%3A+Sai+Solo+%28saisolo%29;%E2%97%86+CRAFT++++%3A+Telegram+Bots%2C+Mini+Apps%2C+WebRTC+%26+APKs;%E2%97%86+COMMERCE+%3A+Purchasing+%26+Selling+Digital+Projects;%E2%97%86+VIBE+++++%3A+Clean+Builds+%E2%80%A2+Smart+Deals+%E2%80%A2+Fast+Shipping" alt="Identity Stream" />
 </div>
 
 <br/>
 
-<!-- Animated Section Divider: Operations -->
+<!-- Section 02: 3D Sliced Badge + Animated Operations -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f172a,50:047857,100:0f172a&height=55&text=02%20%2F%2F%20OPERATIONS%20%26%20DIGITAL%20COMMERCE&fontSize=20&fontColor=34d399&animation=scaleIn" width="95%" alt="Operations Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:31102f,100:e11d48&height=60&text=02%20%E2%80%A2%20BUILD%2C%20PURCHASE%20%26%20SELL&fontSize=19&fontColor=fff1f2&animation=scaleIn" width="92%" alt="02 Operations"/>
 
   <br/><br/>
 
-  <!-- 3D-Styled Dual Operational Cards via Animated SVGs -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2200&pause=850&color=34D399&background=09151E&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=155&lines=%E2%9C%A6+DEV_ENGINE+%3A+Custom+Telegram+Bots%2C+WebApps+%26+Automation;%E2%9C%A6+AUDIO_CORE+%3A+Low-Latency+WebRTC+Voice+Rooms+%26+Streaming;%E2%9C%A6+APP_FORGE++%3A+FastAPI+Backends+%26+Capacitor+Android+APKs;%E2%9C%A6+TRADE_HUB++%3A+Buying%2C+Selling+%26+Deploying+Digital+Assets" alt="Operations Matrix" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2200&pause=850&color=FDA4AF&background=1C0B14&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=150&lines=%E2%9C%A7+DEVELOPING+%3A+Bots%2C+Mini+Apps%2C+FastAPI+%26+WebRTC+Voice+Apps;%E2%9C%A7+MOBILE_APK+%3A+Capacitor+Android+Builds+%26+App+Packaging;%E2%9C%A7+PURCHASING+%3A+Sourcing+Tools%2C+Scripts+%26+Digital+Assets;%E2%9C%A7+SELLING++++%3A+Ready+Projects%2C+Custom+Setups+%26+Deals" alt="Operations Stream" />
 </div>
 
 <br/>
 
-<!-- Animated Section Divider: 3D Tech Stack -->
+<!-- Section 03: 3D Sliced Badge + Shuriken 3D Icons + Stack -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f172a,50:6d28d9,100:0f172a&height=55&text=03%20%2F%2F%203D%20TECH%20STACK%20%26%20ARSENAL&fontSize=20&fontColor=c4b5fd&animation=scaleIn" width="95%" alt="Tech Stack Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:1e1b4b,100:f59e0b&height=60&text=03%20%E2%80%A2%20STACK%20%26%203D%20ICONS&fontSize=19&fontColor=fffbeb&animation=scaleIn" width="92%" alt="03 Stack"/>
 
   <br/><br/>
 
-  <!-- 3D Embossed App-Style Tech Icons -->
-  <img src="https://skillicons.dev/icons?i=python,fastapi,js,nodejs,express,html,css,mongodb,redis,androidstudio,git,github,docker,aws,cloudflare&perline=8" alt="3D Tech Icons" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,js,nodejs,express,mongodb,redis,androidstudio,git,github,docker,aws&perline=6&theme=dark" alt="3D Skill Icons" />
 
   <br/><br/>
 
-  <!-- Animated Stack Stream -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2300&pause=800&color=C4B5FD&background=0F0C24&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=115&lines=CORE+%3A+Python+%E2%80%A2+FastAPI+%E2%80%A2+Node.js+%E2%80%A2+JavaScript+%E2%80%A2+WebRTC;BOTS+%26+APPS+%3A+Telegram+API+%E2%80%A2+Mini+Apps+%E2%80%A2+Capacitor+APK;INFRA+%26+DATA+%3A+MongoDB+%E2%80%A2+Redis+%E2%80%A2+Docker+%E2%80%A2+Cloud+Tunnels" alt="Tech Stack Stream" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=17&duration=2200&pause=850&color=FBBF24&background=1A0D12&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=105&lines=%E2%9A%99%EF%B8%8F+STACK+%3A+Python+%E2%80%A2+FastAPI+%E2%80%A2+Node.js+%E2%80%A2+JavaScript;%F0%9F%8E%9B%EF%B8%8F+MEDIA+%3A+WebRTC+%E2%80%A2+Audio+Streaming+%E2%80%A2+Telegram+Bots;%F0%9F%93%A6+STORE+%3A+MongoDB+%E2%80%A2+Redis+%E2%80%A2+Capacitor+APK+%E2%80%A2+Cloud" alt="Stack Stream" />
 </div>
 
 <br/>
 
-<!-- Animated Section Divider: Search Index -->
+<!-- Section 04: 3D Sliced Badge + Search Keywords -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f172a,50:b45309,100:0f172a&height=55&text=04%20%2F%2F%20SEARCH%20INDEX%20%26%20DISCOVERY%20TAGS&fontSize=20&fontColor=fcd34d&animation=scaleIn" width="95%" alt="Discovery Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:4a1525,100:fbbf24&height=60&text=04%20%E2%80%A2%20SEARCH%20%26%20KEYWORDS&fontSize=19&fontColor=fffbeb&animation=scaleIn" width="92%" alt="04 Keywords"/>
 
   <br/><br/>
 
-  <!-- Animated Discovery Ticker -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2200&pause=800&color=FDE68A&background=171208&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=90&lines=%23SaiSolo+%23saisolo+%23TelegramBot+%23TelegramMiniApp+%23FastAPI;%23WebRTC+%23AndroidAPK+%23DigitalProducts+%23BuyAndSell+%23Automation" alt="Search Keywords Ticker" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2100&pause=800&color=FDE68A&background=1A0D12&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=85&lines=%23SaiSolo+%23saisolo+%23TelegramBot+%23MiniApp+%23FastAPI+%23WebRTC;%23AndroidAPK+%23BuyAndSell+%23DigitalProducts+%23Automation" alt="Search Keywords Stream" />
 </div>
 
 <br/>
 
-<!-- Animated Section Divider: Live Telemetry & 3D Stats -->
+<!-- Section 05: 3D Sliced Badge + Live Stats & Graph -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f172a,50:0284c7,100:0f172a&height=55&text=05%20%2F%2F%20LIVE%20TELEMETRY%20%26%203D%20ACTIVITY&fontSize=20&fontColor=38bdf8&animation=scaleIn" width="95%" alt="Telemetry Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:31102f,100:f59e0b&height=60&text=05%20%E2%80%A2%20LIVE%20STATS%20%26%20ACTIVITY&fontSize=19&fontColor=fffbeb&animation=scaleIn" width="92%" alt="05 Stats"/>
 
   <br/><br/>
 
-  <!-- Live Stats & Streak Cards -->
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&bg_color=0b1120&title_color=38bdf8&icon_color=34d399&text_color=e2e8f0&border_color=1e293b" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&background=0b1120&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&border=1e293b" alt="GitHub Streak" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=TheSaiSolo&show_icons=true&bg_color=1a0d12&title_color=fbbf24&icon_color=fb7185&text_color=fffbeb&border_color=4a1525" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=TheSaiSolo&background=1a0d12&ring=fbbf24&fire=fb7185&currStreakLabel=fbbf24&sideNums=fffbeb&sideLabels=fde68a&dates=fde68a&border=4a1525" alt="GitHub Streak" />
 
   <br/><br/>
 
-  <!-- Animated Contribution Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0b1120&color=38bdf8&line=34d399&point=ffffff&area=true&hide_border=false&border_color=1e293b" width="96%" alt="Animated Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TheSaiSolo&bg_color=1a0d12&color=fbbf24&line=fb7185&point=fffbeb&area=true&hide_border=false&border_color=4a1525" width="96%" alt="Activity Graph" />
 
   <br/><br/>
 
-  <!-- 3D Shaded Waving Footer -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,45:0284c7,80:0f172a,100:020617&height=145&section=footer&text=BUILD%20%E2%80%A2%20PURCHASE%20%E2%80%A2%20SELL%20%E2%80%A2%20SCALE&fontSize=22&fontColor=ffffff&fontAlignY=68&animation=fadeIn" width="100%" alt="Sai Solo 3D Footer"/>
+  <!-- Warm Sunset Waving Footer -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f59e0b,35:b45309,75:4a1525,100:14090f&height=140&section=footer&text=SAI%20SOLO%20%E2%9C%A6%20BUILD%20%E2%80%A2%20BUY%20%E2%80%A2%20SELL&fontSize=22&fontColor=fffbeb&fontAlignY=70&animation=fadeIn" width="100%" alt="Warm Aesthetic Footer"/>
 
 </div>
