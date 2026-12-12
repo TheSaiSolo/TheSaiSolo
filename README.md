@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- 1. Animated Waving Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=165&section=header&text=SAI%20SOLO&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developing%20%E2%80%A2%20Purchasing%20%E2%80%A2%20Selling%20%E2%80%A2%20Digital%20Projects&descAlignY=60&descSize=16" width="100%" alt="Sai Solo Banner"/>
+  <!-- 1. Warm Theme Animated Waving Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0d12,45:4a1525,80:b45309,100:fbbf24&height=165&section=header&text=SAI%20SOLO&fontSize=42&fontColor=fffbeb&fontAlignY=38&desc=Developing%20%E2%80%A2%20Purchasing%20%E2%80%A2%20Selling%20%E2%80%A2%20Digital%20Projects&descAlignY=60&descSize=16" width="100%" alt="Sai Solo Banner"/>
 
   <!-- Warm Aesthetic Rounded Badges -->
   <img src="https://img.shields.io/badge/SAI_SOLO-TheSaiSolo-b45309?style=for-the-badge&logo=sparkle&logoColor=fffbeb" alt="Hub Badge" />
@@ -44,15 +44,15 @@
 
 <br/>
 
-<!-- Rounded Stats Cards & Activity Graph -->
+<!-- Rounded Stats Cards & Top Languages -->
 <div align="center">
 
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=TheSaiSolo&show_icons=true&bg_color=1a0d12&title_color=fbbf24&icon_color=fb7185&text_color=fffbeb&border_color=b45309&border_radius=18" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=TheSaiSolo&background=1a0d12&ring=fbbf24&fire=fb7185&currStreakLabel=fbbf24&sideNums=fffbeb&sideLabels=fde68a&dates=fde68a&border=b45309&border_radius=18" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=TheSaiSolo&background=1a0d12&ring=fbbf24&fire=fb7185&currStreakLabel=fbbf24&currStreakNum=fffbeb&sideNums=fffbeb&sideLabels=fde68a&dates=fde68a&border=b45309&border_radius=18" alt="GitHub Streak" />
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TheSaiSolo&bg_color=1a0d12&color=fbbf24&line=fb7185&point=fffbeb&area=true&hide_border=false&border_color=b45309&radius=16" width="95%" alt="Activity Graph" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheSaiSolo&layout=compact&bg_color=1a0d12&title_color=fbbf24&text_color=fffbeb&border_color=b45309&border_radius=18" alt="Top Languages" />
 
   <br/><br/>
 
